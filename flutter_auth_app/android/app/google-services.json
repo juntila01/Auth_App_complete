@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778211127451",
+    "project_id": "flutter-auth-app-5bd17",
+    "storage_bucket": "flutter-auth-app-5bd17.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778211127451:android:0a24e66984259eb53d563e",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBknTCSxJPOIAS_iRRTM8kYSzvXM1glBcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
